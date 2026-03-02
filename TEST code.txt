@@ -1,0 +1,470 @@
+
+	<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+	<meta charset="UTF-8" />
+			<meta name=viewport content="width=device-width,initial-scale=1,user-scalable=no">
+	
+    
+	
+			
+				
+	<link rel="profile" href="https://gmpg.org/xfn/11" />
+	<link rel="pingback" href="https://exclusivecarcare.co.za/xmlrpc.php" />
+	<link rel="shortcut icon" type="image/x-icon" href="https://exclusivecarcare.co.za/wp-content/uploads/2021/05/cropped-exckusive-care-care-logo.jpg">
+	<link rel="apple-touch-icon" href="https://exclusivecarcare.co.za/wp-content/uploads/2021/05/cropped-exckusive-care-care-logo.jpg"/>
+
+	<title>Pricing &#8211; Exclusive Car Care &amp; Valet</title>
+<meta name='robots' content='max-image-preview:large' />
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel="alternate" type="application/rss+xml" title="Exclusive Car Care &amp; Valet &raquo; Feed" href="https://exclusivecarcare.co.za/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Exclusive Car Care &amp; Valet &raquo; Comments Feed" href="https://exclusivecarcare.co.za/comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Exclusive Car Care &amp; Valet &raquo; Pricing Comments Feed" href="https://exclusivecarcare.co.za/pricing/feed/" />
+<script type="text/javascript">
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/14.0.0\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/14.0.0\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/exclusivecarcare.co.za\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.3.7"}};
+/*! This file is auto-generated */
+!function(i,n){var o,s,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),r=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===r[t]})}function u(e,t,n){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\uddfa\ud83c\uddf3","\ud83c\uddfa\u200b\ud83c\uddf3")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!n(e,"\ud83e\udef1\ud83c\udffb\u200d\ud83e\udef2\ud83c\udfff","\ud83e\udef1\ud83c\udffb\u200b\ud83e\udef2\ud83c\udfff")}return!1}function f(e,t,n){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):i.createElement("canvas"),a=r.getContext("2d",{willReadFrequently:!0}),o=(a.textBaseline="top",a.font="600 32px Arial",{});return e.forEach(function(e){o[e]=t(a,e,n)}),o}function t(e){var t=i.createElement("script");t.src=e,t.defer=!0,i.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",s=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){i.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"}),a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=function(e){c(n=e.data),a.terminate(),t(n)})}catch(e){}c(n=f(s,u,p))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+</script>
+<style type="text/css">
+img.wp-smiley,
+img.emoji {
+	display: inline !important;
+	border: none !important;
+	box-shadow: none !important;
+	height: 1em !important;
+	width: 1em !important;
+	margin: 0 0.07em !important;
+	vertical-align: -0.1em !important;
+	background: none !important;
+	padding: 0 !important;
+}
+</style>
+	<link rel='stylesheet' id='ht_ctc_main_css-css' href='https://exclusivecarcare.co.za/wp-content/plugins/click-to-chat-for-whatsapp/new/inc/assets/css/main.css?ver=4.37' type='text/css' media='all' />
+<link rel='stylesheet' id='layerslider-css' href='https://exclusivecarcare.co.za/wp-content/plugins/LayerSlider/assets/static/layerslider/css/layerslider.css?ver=6.11.2' type='text/css' media='all' />
+<link rel='stylesheet' id='wp-block-library-css' href='https://exclusivecarcare.co.za/wp-includes/css/dist/block-library/style.min.css?ver=6.3.7' type='text/css' media='all' />
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id='global-styles-inline-css' type='text/css'>
+body{--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}body .is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}body .is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}body .is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}body .is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}body .is-layout-flex{flex-wrap: wrap;align-items: center;}body .is-layout-flex > *{margin: 0;}body .is-layout-grid{display: grid;}body .is-layout-grid > *{margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+.wp-block-navigation a:where(:not(.wp-element-button)){color: inherit;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+.wp-block-pullquote{font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel='stylesheet' id='contact-form-7-css' href='https://exclusivecarcare.co.za/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=5.9.8' type='text/css' media='all' />
+<link rel='stylesheet' id='mikado-one-mikado-default-style-css' href='https://exclusivecarcare.co.za/wp-content/themes/mikado1/style.css?ver=6.3.7' type='text/css' media='all' />
+<link rel='stylesheet' id='mikado-one-mikado-child-style-css' href='https://exclusivecarcare.co.za/wp-content/themes/mikado1-child/style.css?ver=6.3.7' type='text/css' media='all' />
+<link rel='stylesheet' id='mediaelement-css' href='https://exclusivecarcare.co.za/wp-includes/js/mediaelement/mediaelementplayer-legacy.min.css?ver=4.2.17' type='text/css' media='all' />
+<link rel='stylesheet' id='wp-mediaelement-css' href='https://exclusivecarcare.co.za/wp-includes/js/mediaelement/wp-mediaelement.min.css?ver=6.3.7' type='text/css' media='all' />
+<link rel='stylesheet' id='mikado-one-mikado-stylesheet-css' href='https://exclusivecarcare.co.za/wp-content/themes/mikado1/css/stylesheet.min.css?ver=6.3.7' type='text/css' media='all' />
+<!--[if IE 9]>
+<link rel='stylesheet' id='mikado-one-mikado-ie9-style-css' href='https://exclusivecarcare.co.za/wp-content/themes/mikado1/css/ie9_stylesheet.cs?ver=6.3.7' type='text/css' media='all' />
+<![endif]-->
+<link rel='stylesheet' id='mikado-one-mikado-blog-css' href='https://exclusivecarcare.co.za/wp-content/themes/mikado1/css/blog.min.css?ver=6.3.7' type='text/css' media='all' />
+<link rel='stylesheet' id='mikado-one-mikado-portfolio-css' href='https://exclusivecarcare.co.za/wp-content/themes/mikado1/css/mkd_portfolio.min.css?ver=6.3.7' type='text/css' media='all' />
+<link rel='stylesheet' id='mikado-one-mikado-slider-css' href='https://exclusivecarcare.co.za/wp-content/themes/mikado1/css/mkd_slider.min.css?ver=6.3.7' type='text/css' media='all' />
+<link rel='stylesheet' id='mikado-one-mikado-testimonials-css' href='https://exclusivecarcare.co.za/wp-content/themes/mikado1/css/mkd_testimonials.min.css?ver=6.3.7' type='text/css' media='all' />
+<link rel='stylesheet' id='mikado-one-mikado-carousel-css' href='https://exclusivecarcare.co.za/wp-content/themes/mikado1/css/mkd_carousel.min.css?ver=6.3.7' type='text/css' media='all' />
+<link rel='stylesheet' id='mikado-one-mikado-style-dynamic-css' href='https://exclusivecarcare.co.za/wp-content/themes/mikado1/css/style_dynamic.css?ver=1622196506' type='text/css' media='all' />
+<link rel='stylesheet' id='mikado-one-mikado-font-awesome-css' href='https://exclusivecarcare.co.za/wp-content/themes/mikado1/css/font-awesome/css/font-awesome.min.css?ver=6.3.7' type='text/css' media='all' />
+<link rel='stylesheet' id='mikado-one-mikado-elegant-icons-css' href='https://exclusivecarcare.co.za/wp-content/themes/mikado1/css/elegant-icons/css/elegant-icons.min.css?ver=6.3.7' type='text/css' media='all' />
+<link rel='stylesheet' id='mikado-one-mikado-responsive-css' href='https://exclusivecarcare.co.za/wp-content/themes/mikado1/css/responsive.min.css?ver=6.3.7' type='text/css' media='all' />
+<link rel='stylesheet' id='mikado-one-mikado-style-dynamic-responsive-css' href='https://exclusivecarcare.co.za/wp-content/themes/mikado1/css/style_dynamic_responsive.css?ver=1622196506' type='text/css' media='all' />
+<link rel='stylesheet' id='js_composer_front-css' href='https://exclusivecarcare.co.za/wp-content/plugins/js_composer/assets/css/js_composer.min.css?ver=6.10.0' type='text/css' media='all' />
+<link rel='stylesheet' id='mikado-one-mikado-google-fonts-css' href='https://fonts.googleapis.com/css?family=Open+Sans%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CUbuntu%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CRaleway%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic%7CMontserrat%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic&#038;subset=latin-ext&#038;ver=1.0.0' type='text/css' media='all' />
+<link rel='stylesheet' id='igniteup-front-compulsory-css' href='https://exclusivecarcare.co.za/wp-content/plugins/igniteup/includes/css/front-compulsory.css?ver=3.4.1' type='text/css' media='all' />
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/jquery/jquery.min.js?ver=3.7.0' id='jquery-core-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1' id='jquery-migrate-js'></script>
+<script type='text/javascript' id='layerslider-utils-js-extra'>
+/* <![CDATA[ */
+var LS_Meta = {"v":"6.11.2","fixGSAP":"1"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/plugins/LayerSlider/assets/static/layerslider/js/layerslider.utils.js?ver=6.11.2' id='layerslider-utils-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/plugins/LayerSlider/assets/static/layerslider/js/layerslider.kreaturamedia.jquery.js?ver=6.11.2' id='layerslider-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/plugins/LayerSlider/assets/static/layerslider/js/layerslider.transitions.js?ver=6.11.2' id='layerslider-transitions-js'></script>
+<meta name="generator" content="Powered by LayerSlider 6.11.2 - Multi-Purpose, Responsive, Parallax, Mobile-Friendly Slider Plugin for WordPress." />
+<!-- LayerSlider updates and docs at: https://layerslider.kreaturamedia.com -->
+<link rel="https://api.w.org/" href="https://exclusivecarcare.co.za/wp-json/" /><link rel="alternate" type="application/json" href="https://exclusivecarcare.co.za/wp-json/wp/v2/pages/10390" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://exclusivecarcare.co.za/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.3.7" />
+<link rel="canonical" href="https://exclusivecarcare.co.za/pricing/" />
+<link rel='shortlink' href='https://exclusivecarcare.co.za/?p=10390' />
+<link rel="alternate" type="application/json+oembed" href="https://exclusivecarcare.co.za/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fexclusivecarcare.co.za%2Fpricing%2F" />
+<link rel="alternate" type="text/xml+oembed" href="https://exclusivecarcare.co.za/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fexclusivecarcare.co.za%2Fpricing%2F&#038;format=xml" />
+<script type="text/javascript">igniteup_ajaxurl = "https://exclusivecarcare.co.za/wp-admin/admin-ajax.php";</script><style type="text/css">.recentcomments a{display:inline !important;padding:0 !important;margin:0 !important;}</style><meta name="generator" content="Powered by WPBakery Page Builder - drag and drop page builder for WordPress."/>
+<link rel="icon" href="https://exclusivecarcare.co.za/wp-content/uploads/2021/05/cropped-exckusive-care-care-logo-32x32.jpg" sizes="32x32" />
+<link rel="icon" href="https://exclusivecarcare.co.za/wp-content/uploads/2021/05/cropped-exckusive-care-care-logo-192x192.jpg" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://exclusivecarcare.co.za/wp-content/uploads/2021/05/cropped-exckusive-care-care-logo-180x180.jpg" />
+<meta name="msapplication-TileImage" content="https://exclusivecarcare.co.za/wp-content/uploads/2021/05/cropped-exckusive-care-care-logo-270x270.jpg" />
+<noscript><style> .wpb_animate_when_almost_visible { opacity: 1; }</style></noscript>
+</head>
+
+<body class="page-template page-template-full_width page-template-full_width-php page page-id-10390 mikado-core-2.0.4 ajax_leftright page_not_loaded  mkd-child-theme-ver-1.0.0 mkd-theme-ver-2.2 smooth_scroll wpb-js-composer js-comp-ver-6.10.0 vc_responsive">
+
+	<div class="ajax_loader"><div class="ajax_loader_1"><div class="cube"></div></div></div>
+<div class="wrapper">
+<div class="wrapper_inner">
+
+    
+	<header class="page_header scrolled_not_transparent  stick">
+	<div class="header_inner clearfix">
+
+<!--insert start-->
+				<!--insert end-->
+	<div class="header_top_bottom_holder">
+				<div class="header_bottom clearfix "  >
+						<div class="container">
+				<div class="container_inner clearfix" >
+					                    					<div class="header_inner_left">
+                        													<div class="mobile_menu_button"><span><i class="fa fa-bars"></i></span></div>
+												
+						
+						
+													<div class="logo_wrapper"  >
+																<div class="mkd_logo"><a  href="https://exclusivecarcare.co.za/"><img class="normal" src="https://exclusivecarcare.co.za/wp-content/uploads/2021/05/exckusive-care-care-logo.jpg" alt="Logo"/><img class="light" src="https://exclusivecarcare.co.za/wp-content/uploads/2021/05/exckusive-care-care-logo.jpg" alt="Logo"/><img class="dark" src="https://exclusivecarcare.co.za/wp-content/uploads/2021/05/exckusive-care-care-logo.jpg" alt="Logo"/><img class="sticky" src="https://exclusivecarcare.co.za/wp-content/uploads/2021/05/exckusive-care-care-logo.jpg" alt="Logo"/><img class="mobile" src="https://exclusivecarcare.co.za/wp-content/uploads/2021/05/exckusive-care-care-logo.jpg" alt="Logo"/></a></div>
+															</div>
+												
+						
+						                        					</div>
+										                                                							<div class="header_inner_right">
+								<div class="side_menu_button_wrapper right">
+																											<div class="side_menu_button">
+<!-- insert start-->
+                                    <!--insert end-->
+																													</div>
+								</div>
+							</div>
+																		<nav class="main_menu drop_down right">
+							<ul id="menu-main-menu" class=""><li id="nav-menu-item-10283" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home  narrow"><a href="https://exclusivecarcare.co.za/" class=""><span class="item_inner"><i class="menu_icon fa blank"></i>Home</span><span class="plus"></span></a></li>
+<li id="nav-menu-item-10376" class="menu-item menu-item-type-post_type menu-item-object-page  narrow"><a href="https://exclusivecarcare.co.za/about-us/" class=""><span class="item_inner"><i class="menu_icon fa blank"></i>About Us</span><span class="plus"></span></a></li>
+<li id="nav-menu-item-10394" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-10390 current_page_item  narrow"><a href="https://exclusivecarcare.co.za/pricing/" class=" current "><span class="item_inner"><i class="menu_icon fa blank"></i>Pricing</span><span class="plus"></span></a></li>
+<li id="nav-menu-item-10453" class="menu-item menu-item-type-post_type menu-item-object-page  narrow"><a href="https://exclusivecarcare.co.za/gallery/" class=""><span class="item_inner"><i class="menu_icon fa blank"></i>Gallery</span><span class="plus"></span></a></li>
+<li id="nav-menu-item-10363" class="menu-item menu-item-type-post_type menu-item-object-page  narrow"><a href="https://exclusivecarcare.co.za/contact-us/" class=""><span class="item_inner"><i class="menu_icon fa blank"></i>Contact Us</span><span class="plus"></span></a></li>
+</ul>						</nav>
+												                        											<nav class="mobile_menu">
+							<ul id="menu-main-menu-1" class=""><li id="mobile-menu-item-10283" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home "><a href="https://exclusivecarcare.co.za/" class=""><span>Home</span></a><span class="mobile_arrow"><i class="fa fa-angle-right"></i><i class="fa fa-angle-down"></i></span></li>
+<li id="mobile-menu-item-10376" class="menu-item menu-item-type-post_type menu-item-object-page "><a href="https://exclusivecarcare.co.za/about-us/" class=""><span>About Us</span></a><span class="mobile_arrow"><i class="fa fa-angle-right"></i><i class="fa fa-angle-down"></i></span></li>
+<li id="mobile-menu-item-10394" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-10390 current_page_item "><a href="https://exclusivecarcare.co.za/pricing/" class=" current "><span>Pricing</span></a><span class="mobile_arrow"><i class="fa fa-angle-right"></i><i class="fa fa-angle-down"></i></span></li>
+<li id="mobile-menu-item-10453" class="menu-item menu-item-type-post_type menu-item-object-page "><a href="https://exclusivecarcare.co.za/gallery/" class=""><span>Gallery</span></a><span class="mobile_arrow"><i class="fa fa-angle-right"></i><i class="fa fa-angle-down"></i></span></li>
+<li id="mobile-menu-item-10363" class="menu-item menu-item-type-post_type menu-item-object-page "><a href="https://exclusivecarcare.co.za/contact-us/" class=""><span>Contact Us</span></a><span class="mobile_arrow"><i class="fa fa-angle-right"></i><i class="fa fa-angle-down"></i></span></li>
+</ul>						</nav>
+											</div>
+				</div>
+							</div>
+		</div>
+	</div>
+
+	</header>
+	<a id='back_to_top' class="right" href='#'>
+			<span class="fa-stack">
+				<span class="arrow_carrot-up"></span>
+			</span>
+	</a>
+
+
+
+<div class="content content_top_margin_none">
+				<div class="meta">
+			
+		<div class="seo_title">Exclusive Car Care &amp; Valet | Pricing</div>
+
+							<span id="mkd_page_id">10390</span>
+			<div class="body_classes">page-template,page-template-full_width,page-template-full_width-php,page,page-id-10390,mikado-core-2.0.4,ajax_leftright,page_not_loaded,,mkd-child-theme-ver-1.0.0,mkd-theme-ver-2.2,smooth_scroll,wpb-js-composer js-comp-ver-6.10.0,vc_responsive</div>
+		</div>
+		<div class="content_inner  ">
+													<div class="full_width">
+	<div class="full_width_inner" style="padding-top:0px !important">
+										<section class="wpb-content-wrapper"><div      class="vc_row wpb_row section " style='background-color:#ffffff;background-image:url(); text-align:left;'><div class=" full_section_inner clearfix"><div class="wpb_column vc_column_container vc_col-sm-12"><div class="vc_column-inner"><div class="wpb_wrapper"><div class='mkd_elements_holder two_columns responsive_mode_from_1000' ><div class='mkd_elements_item vertical_alignment_middle '><div class='mkd_elements_item_inner'><div class='mkd_elements_item_content mkd_elements_inner_2007569235' style='text-align:left;padding:30px 125px 40px 125px;' data-item-class='mkd_elements_inner_2007569235'>
+	<div class="wpb_text_column wpb_content_element ">
+		<div class="wpb_wrapper">
+			<h3>Pricing</h3>
+
+		</div> 
+	</div> <div class="separator  transparent   " style="border-bottom-width:1px;margin-top:25px;margin-bottom:0px"></div>
+
+	<div class="wpb_text_column wpb_content_element ">
+		<div class="wpb_wrapper">
+			<p>Booking for valets essential.<br />
+Credit/Debit card facilities available.</p>
+
+		</div> 
+	</div> <div class="separator  transparent   " style="border-bottom-width:1px;margin-top:31px;margin-bottom:0px"></div>
+</div></div></div><div class='mkd_elements_item vertical_alignment_middle '><div class='mkd_elements_item_inner'><div class='mkd_elements_item_content mkd_elements_inner_1019672319' style='text-align:left;' data-item-class='mkd_elements_inner_1019672319'data-600-768='0px 0px 0px 0px'data-480-600='0px 0px 0px 0px'data-480='0px 0px 0px 0px'>
+	<div class="wpb_single_image wpb_content_element vc_align_center">
+		<div>
+		<div class="wpb_wrapper">
+			
+			<img width="1100" height="687" src="https://exclusivecarcare.co.za/wp-content/uploads/2014/09/portfolio-weekend-leisure.jpg" class="attachment-full" alt="Image Title" decoding="async" title="portfolio weekend leisure" fetchpriority="high" srcset="https://exclusivecarcare.co.za/wp-content/uploads/2014/09/portfolio-weekend-leisure.jpg 1100w, https://exclusivecarcare.co.za/wp-content/uploads/2014/09/portfolio-weekend-leisure-300x187.jpg 300w, https://exclusivecarcare.co.za/wp-content/uploads/2014/09/portfolio-weekend-leisure-1024x640.jpg 1024w, https://exclusivecarcare.co.za/wp-content/uploads/2014/09/portfolio-weekend-leisure-768x480.jpg 768w, https://exclusivecarcare.co.za/wp-content/uploads/2014/09/portfolio-weekend-leisure-700x437.jpg 700w" sizes="(max-width: 1100px) 100vw, 1100px" />
+		</div> 
+		</div>
+	</div> </div></div></div></div></div></div></div></div></div><div      class="vc_row wpb_row section " style='background-color:#000000;background-image:url(); text-align:left;'><div class=" full_section_inner clearfix"><div class="wpb_column vc_column_container vc_col-sm-2"><div class="vc_column-inner"><div class="wpb_wrapper"></div></div></div><div class="wpb_column vc_column_container vc_col-sm-8"><div class="vc_column-inner"><div class="wpb_wrapper"><div class='service_table_holder '><ul class='service_table_inner' style=' background-color: #000000;'><li class='service_icon' ></li><li class='service_table_title_holder ' style=''><div class='service_table_title_inner'></div></li><li class='service_table_content' style="color: #ededed;"></p>
+<ul>
+<li><strong>MINI VALET SMALL/MEDIUM VEHICLES </strong>&#8211; FROM R230.00 (DIRTY &#8211; R280.00)</li>
+<li><strong>MINI VALET LARGE CARS </strong>&#8211; FROM R300.00 (DIRTY R350.00)</li>
+<li><strong>MINI VALET SUV-BAKKIES VEHICLES </strong>&#8211; FROM R300.00 (DIRTY<br />
+R350.00)</li>
+<li><strong>PREP FOR DELIVERIES </strong>&#8211; R280.00</li>
+<li><strong>MINI VALET KOMBI&#8217;S </strong>&#8211; FROM R450</li>
+<li><strong>SIGNAGE REMOVAL FROM &#8211; </strong>R250.00</li>
+<li><strong>DOG HAIRS EXTRA CHARGE &#8211; </strong>R50.00</li>
+<li><strong>COMPOUND POLISH-FROM &#8211; </strong>R650.00-NORMAL POLISH FROM R550.00</li>
+<li><strong>SEATS ONLY DEEP CLEAN -FROM </strong>&#8211; R450.00</li>
+<li><strong>FULL VALET SMALL PACKAGE CARS </strong>&#8211; R900.00</li>
+<li><strong>FULL VALET MEDIUM PACKAGE CARS </strong>&#8211; R1000.00</li>
+<li><strong>FULL VALET LARGE PACKAGE CARS </strong>&#8211; R1100.00</li>
+<li><strong>FULL VALET PACKAGE SUV&#8217;S </strong>&#8211; R1200.00</li>
+<li><strong>FULL VALET PACKAGE KOMBI&#8217;S </strong>&#8211; R1400.00</li>
+<li><strong>INTERIOR VALET SMALL CARS </strong>&#8211; R700.00</li>
+<li><strong>INTERIOR VALET MEDIUM CARS </strong>&#8211; R800.00</li>
+<li><strong>INTERIOR VALET LARGE CARS </strong>&#8211; R900.00</li>
+<li><strong>INTERIOR VALET SUV&#8217;S </strong>&#8211; R1000.00</li>
+<li><strong>INTERIOR VALET KOMBI&#8217;S </strong>&#8211; R1100.00</li>
+<li><strong>OVERNIGHT PARKING</strong> &#8211; R150.00</li>
+<li><strong>INDUSTRIAL FALL OUT REMOVAL FROM &#8211; </strong>R750.00</li>
+<li><strong>NORMAL POLISH-SMALL/MEDIUM CARS</strong>  &#8211; R230-LARGE CARS &amp; SUV&#8217;S R350</li>
+<li><strong>HEAD LIGHT RESTORATION </strong>&#8211; R450.00 PER SET</li>
+<li><strong>LEATHER CREAM </strong>&#8211; FROM R120.00</li>
+<li><strong>ROOF LINING CLEAN </strong>&#8211; FROM R200.00</li>
+<li><strong>ENGINE WASH </strong>&#8211; R250.00 &#8211; TOP/BOTTOM R280.</li>
+<li><strong>NEO APLLICATION </strong>&#8211; R1700.00</li>
+<li><strong>ENGINE WASH WILL BE DONE AT CUSTOMERS OWN RISK</strong></li>
+</ul>
+<p></li></ul></div>
+	<div class="wpb_single_image wpb_content_element vc_align_center">
+		<div>
+		<div class="wpb_wrapper">
+			
+			<img width="1024" height="576" src="https://exclusivecarcare.co.za/wp-content/uploads/2023/11/exclsuivecc-1024x576.jpg" class="vc_box_shadow_circle_2 attachment-large" alt="" decoding="async" title="exclsuivecc" srcset="https://exclusivecarcare.co.za/wp-content/uploads/2023/11/exclsuivecc-1024x576.jpg 1024w, https://exclusivecarcare.co.za/wp-content/uploads/2023/11/exclsuivecc-300x169.jpg 300w, https://exclusivecarcare.co.za/wp-content/uploads/2023/11/exclsuivecc-768x432.jpg 768w, https://exclusivecarcare.co.za/wp-content/uploads/2023/11/exclsuivecc-1536x864.jpg 1536w, https://exclusivecarcare.co.za/wp-content/uploads/2023/11/exclsuivecc-700x394.jpg 700w, https://exclusivecarcare.co.za/wp-content/uploads/2023/11/exclsuivecc.jpg 1707w" sizes="(max-width: 1024px) 100vw, 1024px" />
+		</div> 
+		</div>
+	</div> </div></div></div><div class="wpb_column vc_column_container vc_col-sm-2"><div class="vc_column-inner"><div class="wpb_wrapper"></div></div></div></div></div><div      class="vc_row wpb_row section " style='background-image:url(); text-align:left;'><div class=" full_section_inner clearfix"><div class="wpb_column vc_column_container vc_col-sm-12"><div class="vc_column-inner"><div class="wpb_wrapper"></div></div></div></div></div><div      class="vc_row wpb_row section " style='background-image:url(); text-align:left;'><div class=" full_section_inner clearfix"><div class="wpb_column vc_column_container vc_col-sm-12"><div class="vc_column-inner"><div class="wpb_wrapper">
+	<div class="wpb_text_column wpb_content_element ">
+		<div class="wpb_wrapper">
+			
+		</div> 
+	</div> </div></div></div></div></div>
+</section>										 
+																</div>
+	</div>	
+	
+    </div>
+</div>
+
+
+<footer >
+	<div class="footer_inner clearfix">
+					<div class="footer_top_holder">
+				<div class="footer_top">
+										<div class="container">
+						<div class="container_inner">
+																							<div class="three_columns clearfix">
+										<div class="mkd_column column1">
+											<div class="column_inner">
+												<div id="nav_menu-2" class="widget widget_nav_menu"><h4>Menu</h4><div class="menu-main-menu-container"><ul id="menu-main-menu-2" class="menu"><li id="menu-item-10283" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-10283"><a href="https://exclusivecarcare.co.za/">Home</a></li>
+<li id="menu-item-10376" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10376"><a href="https://exclusivecarcare.co.za/about-us/">About Us</a></li>
+<li id="menu-item-10394" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-10390 current_page_item menu-item-10394"><a href="https://exclusivecarcare.co.za/pricing/" aria-current="page">Pricing</a></li>
+<li id="menu-item-10453" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10453"><a href="https://exclusivecarcare.co.za/gallery/">Gallery</a></li>
+<li id="menu-item-10363" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-10363"><a href="https://exclusivecarcare.co.za/contact-us/">Contact Us</a></li>
+</ul></div></div>											</div>
+										</div>
+										<div class="mkd_column column2">
+											<div class="column_inner">
+												<div id="text-4" class="widget widget_text"><h4>Say Hello</h4>			<div class="textwidget"><div class="wpb_text_column wpb_content_element ">
+<div class="wpb_wrapper">
+<p><em><strong>Tel:</strong></em> <a href="tel: 041 368 7316">+27 41 368 7316</a></p>
+<p><strong><em>Mon &#8211; Sat:</em></strong> 7:30 a.m – 5 p.m</p>
+<p><strong><em>Address: Walmer Shopping Centre<br />
+</em></strong><em>25 9th Ave, Walmer, Gqeberha, 6065</em></p>
+</div>
+</div>
+</div>
+		</div>											</div>
+										</div>
+										<div class="mkd_column column3">
+											<div class="column_inner">
+												<div id="text-3" class="widget widget_text"><h4>Find us</h4>			<div class="textwidget"><div class="separator  transparent position_center  " style="border-bottom-width:1px;margin-top:27px;margin-bottom:16px"></div>
+ 
+
+<span class="mkd_icon_shade mkd_icon_shortcode font_awesome circle  " data-hover-background-color=#D53480  style="background-color: #14539A;border-width: 0px!important; border-style:solid;margin: 0 6px 6px 0;line-height:90px;width:90px;height:90px; "><a href="https://www.facebook.com/exclusivecarcare.co.za" target="_blank" style="color: #ffffff;" rel="noopener"><i class="fa fa-facebook" data-hover-color=#ffffff style="font-size: 18px;color: #ffffff;vertical-align:bottom;line-height:90px; "></i></a></span>
+
+<span class="mkd_icon_shade mkd_icon_shortcode font_awesome circle  " data-hover-background-color=#D53480  style="background-color: #F78F27;border-width: 0px!important; border-style:solid;margin: 0 6px 6px 0;line-height:90px;width:90px;height:90px; "><a href="https://www.instagram.com/exclusivecarcare/" target="_blank" style="color: #ffffff;" rel="noopener"><i class="fa fa-instagram" data-hover-color=#ffffff style="font-size: 18px;color: #ffffff;vertical-align:bottom;line-height:90px; "></i></a></span>
+
+<span class="mkd_icon_shade mkd_icon_shortcode font_awesome circle  " data-hover-background-color=#01FD05  style="background-color: #2BAAD9;border-width: 0px!important; border-style:solid;margin: 0 6px 6px 0;line-height:90px;width:90px;height:90px; "><a href="https://g.page/exclusive-car-care-and-valet?share" target="_blank" style="color: #ffffff;" rel="noopener"><i class="fa fa-map-marker" data-hover-color=#ffffff style="font-size: 18px;color: #ffffff;vertical-align:bottom;line-height:90px; "></i></a></span>
+</div>
+		</div>											</div>
+										</div>
+									</div>
+																						</div>
+					</div>
+								</div>
+                			</div>
+				                            <div class="footer_bottom_border_holder " style="height: 1px;background-color: #252525;"></div>
+            			<div class="footer_bottom_holder">
+                <div class="footer_bottom_holder_inner">
+                                        <div class="container">
+                        <div class="container_inner">
+                            
+                                                                <div class="column_inner">
+                                        			<div class="textwidget"><div class="separator  transparent position_center  " style="margin-bottom:3px"></div>
+
+<p><a href="https://webxtreme.co.za" target="”_blank”" rel="noopener"> <span style="color: #d1d1d1;">designed by webXtreme </span></a><a href="https://cloudspace.co.za" target="”_blank”" rel="noopener"> <span style="color: #d1d1d1;">&#8211; hosted by Cloud Space</span></a></p>
+</div>
+		                                    </div>
+                                                                                        </div>
+                    </div>
+                                </div>
+			</div>
+            		        	</div>
+</footer>
+</div>
+</div>
+		<!-- Click to Chat - https://holithemes.com/plugins/click-to-chat/  v4.37 -->
+			<style id="ht-ctc-entry-animations">.ht_ctc_entry_animation{animation-duration:0.4s;animation-fill-mode:both;animation-delay:0s;animation-iteration-count:1;}			@keyframes ht_ctc_anim_corner {0% {opacity: 0;transform: scale(0);}100% {opacity: 1;transform: scale(1);}}.ht_ctc_an_entry_corner {animation-name: ht_ctc_anim_corner;animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1);transform-origin: bottom var(--side, right);}
+			</style>						<div class="ht-ctc ht-ctc-chat ctc-analytics ctc_wp_desktop style-8  ht_ctc_entry_animation ht_ctc_an_entry_corner " id="ht-ctc-chat"  
+				style="display: none;  position: fixed; bottom: 15px; right: 15px;"   >
+								<div class="ht_ctc_style ht_ctc_chat_style">
+				
+<style id="ht-ctc-s8">
+.ht-ctc-style-8 .s_8 .s_8_icon{order:0;margin-right:15px;;}.ht-ctc .ht-ctc-style-8:hover .s_8 svg g path{fill:#ffffff !important;}.ht-ctc .ht-ctc-style-8:hover .s_8 .ht-ctc-s8-text{color:#01fd05 !important;}.ht-ctc .ht-ctc-style-8:hover .s_8{box-shadow: 0 3px 3px 0 rgba(7,6,6,.14), 0 1px 7px 0 rgba(0,0,0,.12), 0 3px 1px -1px rgba(0,0,0,.2) !important; transition: .2s ease-out !important; background-color:#000000 !important; }</style>
+
+<div class = "ht-ctc-style-8 ctc_s_8 ctc-analytics" >
+	<span class="s_8 ctc-analytics" style="display: flex;  padding: 0 2rem;letter-spacing: .5px;transition: .2s ease-out;text-align:center; justify-content: center;align-items: center;border-radius:4px;height:36px;line-height:36px;vertical-align:middle;box-shadow:0 2px 2px 0 rgba(0,0,0,.14), 0 1px 5px 0 rgba(0,0,0,.12), 0 3px 1px -2px rgba(0,0,0,.2);box-sizing:inherit;background-color:#01fd05; overflow:hidden;">
+	<span class="s_8_icon">
+		<svg style="display:block;" height="16px" version="1.1" viewBox="0 0 509 512" width="16px">
+        <g fill="none" fill-rule="evenodd" id="Page-1" stroke="none" stroke-width="1">
+            <path style="fill: #ffffff;" d="M259.253137,0.00180389396 C121.502859,0.00180389396 9.83730687,111.662896 9.83730687,249.413175 C9.83730687,296.530232 22.9142299,340.597122 45.6254897,378.191325 L0.613226597,512.001804 L138.700183,467.787757 C174.430395,487.549184 215.522926,498.811168 259.253137,498.811168 C396.994498,498.811168 508.660049,387.154535 508.660049,249.415405 C508.662279,111.662896 396.996727,0.00180389396 259.253137,0.00180389396 L259.253137,0.00180389396 Z M259.253137,459.089875 C216.65782,459.089875 176.998957,446.313956 143.886359,424.41206 L63.3044195,450.21808 L89.4939401,372.345171 C64.3924908,337.776609 49.5608297,295.299463 49.5608297,249.406486 C49.5608297,133.783298 143.627719,39.7186378 259.253137,39.7186378 C374.871867,39.7186378 468.940986,133.783298 468.940986,249.406486 C468.940986,365.025215 374.874096,459.089875 259.253137,459.089875 Z M200.755924,146.247066 C196.715791,136.510165 193.62103,136.180176 187.380228,135.883632 C185.239759,135.781068 182.918689,135.682963 180.379113,135.682963 C172.338979,135.682963 164.002301,138.050856 158.97889,143.19021 C152.865178,149.44439 137.578667,164.09322 137.578667,194.171258 C137.578667,224.253755 159.487251,253.321759 162.539648,257.402027 C165.600963,261.477835 205.268745,324.111057 266.985579,349.682963 C315.157262,369.636141 329.460495,367.859106 340.450462,365.455539 C356.441543,361.9639 376.521811,350.186865 381.616571,335.917077 C386.711331,321.63837 386.711331,309.399797 385.184018,306.857991 C383.654475,304.305037 379.578667,302.782183 373.464955,299.716408 C367.351242,296.659552 337.288812,281.870254 331.68569,279.83458 C326.080339,277.796676 320.898622,278.418749 316.5887,284.378615 C310.639982,292.612729 304.918689,301.074268 300.180674,306.09099 C296.46161,310.02856 290.477218,310.577055 285.331175,308.389764 C278.564174,305.506821 259.516237,298.869139 236.160607,278.048627 C217.988923,261.847958 205.716906,241.83458 202.149458,235.711949 C198.582011,229.598236 201.835077,225.948292 204.584241,222.621648 C207.719135,218.824546 210.610997,216.097679 213.667853,212.532462 C216.724709,208.960555 218.432625,207.05866 220.470529,202.973933 C222.508433,198.898125 221.137195,194.690767 219.607652,191.629452 C218.07588,188.568136 205.835077,158.494558 200.755924,146.247066 Z" 
+            fill="#ffffff" id="htwaicon-chat"/>
+        </g>
+        </svg>	</span>
+	<span class="ht-ctc-s8-text s8_span ctc-analytics ctc_cta" style="height: 100%; color:#000000;  ">
+		WhatsApp us	</span>
+	</span>
+</div>
+				</div>
+			</div>
+							<span class="ht_ctc_chat_data" data-settings="{&quot;number&quot;:&quot;27413687316&quot;,&quot;pre_filled&quot;:&quot;Hi I am on your website exclusivecarcare.co.za , please assist me with&quot;,&quot;dis_m&quot;:&quot;show&quot;,&quot;dis_d&quot;:&quot;show&quot;,&quot;css&quot;:&quot;cursor: pointer; z-index: 99999999;&quot;,&quot;pos_d&quot;:&quot;position: fixed; bottom: 15px; right: 15px;&quot;,&quot;pos_m&quot;:&quot;position: fixed; bottom: 15px; right: 15px;&quot;,&quot;side_d&quot;:&quot;right&quot;,&quot;side_m&quot;:&quot;right&quot;,&quot;schedule&quot;:&quot;no&quot;,&quot;se&quot;:150,&quot;ani&quot;:&quot;no-animation&quot;,&quot;url_target_d&quot;:&quot;_blank&quot;,&quot;ga&quot;:&quot;yes&quot;,&quot;gtm&quot;:&quot;1&quot;,&quot;fb&quot;:&quot;yes&quot;,&quot;webhook_format&quot;:&quot;json&quot;,&quot;g_init&quot;:&quot;default&quot;,&quot;g_an_event_name&quot;:&quot;chat: {number}&quot;,&quot;gtm_event_name&quot;:&quot;Click to Chat&quot;,&quot;pixel_event_name&quot;:&quot;Click to Chat by HoliThemes&quot;}" data-rest="f0fa547fdf"></span>
+				<script type="text/html" id="wpb-modifications"></script><script type='text/javascript' id='ht_ctc_app_js-js-extra'>
+/* <![CDATA[ */
+var ht_ctc_chat_var = {"number":"27413687316","pre_filled":"Hi I am on your website exclusivecarcare.co.za , please assist me with","dis_m":"show","dis_d":"show","css":"cursor: pointer; z-index: 99999999;","pos_d":"position: fixed; bottom: 15px; right: 15px;","pos_m":"position: fixed; bottom: 15px; right: 15px;","side_d":"right","side_m":"right","schedule":"no","se":"150","ani":"no-animation","url_target_d":"_blank","ga":"yes","gtm":"1","fb":"yes","webhook_format":"json","g_init":"default","g_an_event_name":"chat: {number}","gtm_event_name":"Click to Chat","pixel_event_name":"Click to Chat by HoliThemes"};
+var ht_ctc_variables = {"g_an_event_name":"chat: {number}","gtm_event_name":"Click to Chat","pixel_event_type":"trackCustom","pixel_event_name":"Click to Chat by HoliThemes","g_an_params":["g_an_param_1","g_an_param_2"],"g_an_param_1":{"key":"event_category","value":"Click to Chat for WhatsApp"},"g_an_param_2":{"key":"event_label","value":"{title}, {url}"},"pixel_params":["pixel_param_1","pixel_param_2","pixel_param_3","pixel_param_4"],"pixel_param_1":{"key":"Category","value":"Click to Chat for WhatsApp"},"pixel_param_2":{"key":"ID","value":"{number}"},"pixel_param_3":{"key":"Title","value":"{title}"},"pixel_param_4":{"key":"URL","value":"{url}"},"gtm_params":["gtm_param_1","gtm_param_2","gtm_param_3","gtm_param_4","gtm_param_5"],"gtm_param_1":{"key":"type","value":"chat"},"gtm_param_2":{"key":"number","value":"{number}"},"gtm_param_3":{"key":"title","value":"{title}"},"gtm_param_4":{"key":"url","value":"{url}"},"gtm_param_5":{"key":"ref","value":"dataLayer push"}};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/plugins/click-to-chat-for-whatsapp/new/inc/assets/js/app.js?ver=4.37' id='ht_ctc_app_js-js' defer data-wp-strategy='defer'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/dist/vendor/wp-polyfill-inert.min.js?ver=3.1.2' id='wp-polyfill-inert-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/dist/vendor/regenerator-runtime.min.js?ver=0.13.11' id='regenerator-runtime-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0' id='wp-polyfill-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/dist/hooks.min.js?ver=c6aec9a8d4e5a5d543a1' id='wp-hooks-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/dist/i18n.min.js?ver=7701b0c3857f914212ef' id='wp-i18n-js'></script>
+<script id="wp-i18n-js-after" type="text/javascript">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+</script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=5.9.8' id='swv-js'></script>
+<script type='text/javascript' id='contact-form-7-js-extra'>
+/* <![CDATA[ */
+var wpcf7 = {"api":{"root":"https:\/\/exclusivecarcare.co.za\/wp-json\/","namespace":"contact-form-7\/v1"}};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/plugins/contact-form-7/includes/js/index.js?ver=5.9.8' id='contact-form-7-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/doubletaptogo.js?ver=6.3.7' id='doubletaptogo-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/modernizr.min.js?ver=6.3.7' id='modernizr-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/jquery.appear.js?ver=6.3.7' id='appear-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/hoverIntent.min.js?ver=1.10.2' id='hoverIntent-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/jquery/ui/core.min.js?ver=1.13.2' id='jquery-ui-core-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/jquery/ui/mouse.min.js?ver=1.13.2' id='jquery-ui-mouse-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/jquery/ui/draggable.min.js?ver=1.13.2' id='jquery-ui-draggable-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/jquery/ui/droppable.min.js?ver=1.13.2' id='jquery-ui-droppable-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/jquery/ui/resizable.min.js?ver=1.13.2' id='jquery-ui-resizable-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/jquery/ui/selectable.min.js?ver=1.13.2' id='jquery-ui-selectable-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/jquery/ui/sortable.min.js?ver=1.13.2' id='jquery-ui-sortable-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/jquery/ui/accordion.min.js?ver=1.13.2' id='jquery-ui-accordion-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/jquery/ui/menu.min.js?ver=1.13.2' id='jquery-ui-menu-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/dist/dom-ready.min.js?ver=392bdd43726760d1f3ca' id='wp-dom-ready-js'></script>
+<script type='text/javascript' id='wp-a11y-js-translations'>
+( function( domain, translations ) {
+	var localeData = translations.locale_data[ domain ] || translations.locale_data.messages;
+	localeData[""].domain = domain;
+	wp.i18n.setLocaleData( localeData, domain );
+} )( "default", {"translation-revision-date":"2025-08-27 14:00:11+0000","generator":"GlotPress\/4.0.1","domain":"messages","locale_data":{"messages":{"":{"domain":"messages","plural-forms":"nplurals=2; plural=n != 1;","lang":"en_ZA"},"Notifications":["Notifications"]}},"comment":{"reference":"wp-includes\/js\/dist\/a11y.js"}} );
+</script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/dist/a11y.min.js?ver=7032343a947cfccf5608' id='wp-a11y-js'></script>
+<script type='text/javascript' id='jquery-ui-autocomplete-js-extra'>
+/* <![CDATA[ */
+var uiAutocompleteL10n = {"noResults":"No results found.","oneResult":"1 result found. Use up and down arrow keys to navigate.","manyResults":"%d results found. Use up and down arrow keys to navigate.","itemSelected":"Item selected."};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/jquery/ui/autocomplete.min.js?ver=1.13.2' id='jquery-ui-autocomplete-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/jquery/ui/controlgroup.min.js?ver=1.13.2' id='jquery-ui-controlgroup-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/jquery/ui/checkboxradio.min.js?ver=1.13.2' id='jquery-ui-checkboxradio-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/jquery/ui/button.min.js?ver=1.13.2' id='jquery-ui-button-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.13.2' id='jquery-ui-datepicker-js'></script>
+<script id="jquery-ui-datepicker-js-after" type="text/javascript">
+jQuery(function(jQuery){jQuery.datepicker.setDefaults({"closeText":"Close","currentText":"Today","monthNames":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthNamesShort":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"nextText":"Next","prevText":"Previous","dayNames":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"dayNamesShort":["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],"dayNamesMin":["S","M","T","W","T","F","S"],"dateFormat":"mm\/dd\/yy","firstDay":1,"isRTL":false});});
+</script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/jquery/ui/dialog.min.js?ver=1.13.2' id='jquery-ui-dialog-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/jquery/ui/progressbar.min.js?ver=1.13.2' id='jquery-ui-progressbar-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/jquery/ui/slider.min.js?ver=1.13.2' id='jquery-ui-slider-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/jquery/ui/spinner.min.js?ver=1.13.2' id='jquery-ui-spinner-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/jquery/ui/tabs.min.js?ver=1.13.2' id='jquery-ui-tabs-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/jquery/ui/tooltip.min.js?ver=1.13.2' id='jquery-ui-tooltip-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/jquery/jquery.form.min.js?ver=4.3.0' id='jquery-form-js'></script>
+<script id="mediaelement-core-js-before" type="text/javascript">
+var mejsL10n = {"language":"en","strings":{"mejs.download-file":"Download File","mejs.install-flash":"You are using a browser that does not have Flash player enabled or installed. Please turn on your Flash player plugin or download the latest version from https:\/\/get.adobe.com\/flashplayer\/","mejs.fullscreen":"Fullscreen","mejs.play":"Play","mejs.pause":"Pause","mejs.time-slider":"Time Slider","mejs.time-help-text":"Use Left\/Right Arrow keys to advance one second, Up\/Down arrows to advance ten seconds.","mejs.live-broadcast":"Live Broadcast","mejs.volume-help-text":"Use Up\/Down Arrow keys to increase or decrease volume.","mejs.unmute":"Unmute","mejs.mute":"Mute","mejs.volume-slider":"Volume Slider","mejs.video-player":"Video Player","mejs.audio-player":"Audio Player","mejs.captions-subtitles":"Captions\/Subtitles","mejs.captions-chapters":"Chapters","mejs.none":"None","mejs.afrikaans":"Afrikaans","mejs.albanian":"Albanian","mejs.arabic":"Arabic","mejs.belarusian":"Belarusian","mejs.bulgarian":"Bulgarian","mejs.catalan":"Catalan","mejs.chinese":"Chinese","mejs.chinese-simplified":"Chinese (Simplified)","mejs.chinese-traditional":"Chinese (Traditional)","mejs.croatian":"Croatian","mejs.czech":"Czech","mejs.danish":"Danish","mejs.dutch":"Dutch","mejs.english":"English","mejs.estonian":"Estonian","mejs.filipino":"Filipino","mejs.finnish":"Finnish","mejs.french":"French","mejs.galician":"Galician","mejs.german":"German","mejs.greek":"Greek","mejs.haitian-creole":"Haitian Creole","mejs.hebrew":"Hebrew","mejs.hindi":"Hindi","mejs.hungarian":"Hungarian","mejs.icelandic":"Icelandic","mejs.indonesian":"Indonesian","mejs.irish":"Irish","mejs.italian":"Italian","mejs.japanese":"Japanese","mejs.korean":"Korean","mejs.latvian":"Latvian","mejs.lithuanian":"Lithuanian","mejs.macedonian":"Macedonian","mejs.malay":"Malay","mejs.maltese":"Maltese","mejs.norwegian":"Norwegian","mejs.persian":"Persian","mejs.polish":"Polish","mejs.portuguese":"Portuguese","mejs.romanian":"Romanian","mejs.russian":"Russian","mejs.serbian":"Serbian","mejs.slovak":"Slovak","mejs.slovenian":"Slovenian","mejs.spanish":"Spanish","mejs.swahili":"Swahili","mejs.swedish":"Swedish","mejs.tagalog":"Tagalog","mejs.thai":"Thai","mejs.turkish":"Turkish","mejs.ukrainian":"Ukrainian","mejs.vietnamese":"Vietnamese","mejs.welsh":"Welsh","mejs.yiddish":"Yiddish"}};
+</script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17' id='mediaelement-core-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/mediaelement/mediaelement-migrate.min.js?ver=6.3.7' id='mediaelement-migrate-js'></script>
+<script type='text/javascript' id='mediaelement-js-extra'>
+/* <![CDATA[ */
+var _wpmejsSettings = {"pluginPath":"\/wp-includes\/js\/mediaelement\/","classPrefix":"mejs-","stretching":"responsive","audioShortcodeLibrary":"mediaelement","videoShortcodeLibrary":"mediaelement"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/mediaelement/wp-mediaelement.min.js?ver=6.3.7' id='wp-mediaelement-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/easypiechart.js?ver=6.3.7' id='easypiechart-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/jquery.nicescroll.min.js?ver=6.3.7' id='nicescroll-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/plugins/js_composer/assets/lib/prettyphoto/js/jquery.prettyPhoto.min.js?ver=6.10.0' id='prettyphoto-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/jquery.fitvids.js?ver=6.3.7' id='fitvids-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/plugins/js_composer/assets/lib/flexslider/jquery.flexslider.min.js?ver=6.10.0' id='flexslider-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/jquery.waitforimages.js?ver=6.3.7' id='waitforimages-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/infinitescroll.js?ver=6.3.7' id='infinitescroll-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/waypoints.min.js?ver=6.3.7' id='waypoints-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/jplayer.min.js?ver=6.3.7' id='jplayer-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/bootstrap.carousel.js?ver=6.3.7' id='bootstrap-carousel-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/skrollr.js?ver=6.3.7' id='skrollr-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/Chart.min.js?ver=6.3.7' id='Chart-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/jquery.easing.1.3.js?ver=6.3.7' id='jquery-easing-1.3-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/jquery.blob.min.js?ver=6.3.7' id='jquery-blob-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/jquery.countdown.min.js?ver=6.3.7' id='jquery-countdown-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/jquery.multiscroll.min.js?ver=6.3.7' id='jquery-multiscroll-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/jquery.mousewheel.min.js?ver=6.3.7' id='mousewheel-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/plugins/js_composer/assets/lib/bower/isotope/dist/isotope.pkgd.min.js?ver=6.10.0' id='isotope-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/jquery.mixitup.min.js?ver=6.3.7' id='mixitup-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/jquery.carouFredSel-6.2.1.js?ver=6.3.7' id='carouFredSel-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/jquery.fullPage.min.js?ver=6.3.7' id='one_page_scroll-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/lemmon-slider.js?ver=6.3.7' id='lemmonSlider-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/jquery.touchSwipe.min.js?ver=6.3.7' id='touchSwipe-js'></script>
+<script type='text/javascript' id='mikado-one-mikado-default-dynamic-js-extra'>
+/* <![CDATA[ */
+var no_ajax_obj = {"no_ajax_pages":["","https:\/\/exclusivecarcare.co.za\/wp-login.php?action=logout&_wpnonce=f2550edb6b"]};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/default_dynamic.js?ver=1622196506' id='mikado-one-mikado-default-dynamic-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/mkd_portfolio.js?ver=6.3.7' id='mikado-one-mikado-portfolio-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/mkd_testimonials.min.js?ver=6.3.7' id='mikado-one-mikado-testimonials-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/mkd_carousel.min.js?ver=6.3.7' id='mikado-one-mikado-carousel-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/default.min.js?ver=6.3.7' id='mikado-one-mikado-default-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/blog.min.js?ver=6.3.7' id='mikado-one-mikado-blog-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/mkd_slider.js?ver=6.3.7' id='mikado-one-mikado-slider-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/TweenLite.min.js?ver=6.3.7' id='TweenLite-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/ScrollToPlugin.min.js?ver=6.3.7' id='ScrollToPlugin-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/plugins/smoothPageScroll.js?ver=6.3.7' id='smoothPageScroll-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-includes/js/comment-reply.min.js?ver=6.3.7' id='comment-reply-js'></script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/plugins/js_composer/assets/js/dist/js_composer_front.min.js?ver=6.10.0' id='wpb_composer_front_js-js'></script>
+<script type='text/javascript' id='mkd-like-js-extra'>
+/* <![CDATA[ */
+var mkdLike = {"ajaxurl":"https:\/\/exclusivecarcare.co.za\/wp-admin\/admin-ajax.php"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://exclusivecarcare.co.za/wp-content/themes/mikado1/js/mkd-like.js?ver=1.0' id='mkd-like-js'></script>
+</body>
+</html>
